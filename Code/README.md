@@ -36,6 +36,17 @@ Further information can be found:
 
 Dave Williams | G8PUO | DitroniX 1981-2024 | ditronix.net
 
+[Project README](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board#readme)
+
+## Further information
+
+| Project resources | Community and support |
+| --- | --- |
+| [Code examples](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/tree/main/Code) for firmware and sketches | [Discussions](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/discussions) for questions and feedback |
+| [Datasheets and information](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/tree/main/Datasheets%20and%20Information) for hardware documentation | [Issues](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/issues) for bug reports and fixes |
+| [Files and Code Folders](https://ditronix.github.io/repositories.html) for the repository directory | [Contact DitroniX](https://ditronix.net/pages/contact) |
+| [Code documentation](https://ditronix.github.io/code/IPEX-IoT-Power-Energy-Controller-Expansion-Board/) | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
+
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 
 **Dave Williams · Maidstone, UK**

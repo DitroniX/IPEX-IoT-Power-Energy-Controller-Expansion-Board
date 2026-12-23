@@ -29,3 +29,17 @@ Hardware reference files, component documents and design graphics available in t
 ---
 
 DitroniX · STEM technology for the community · IPEX Controller Expansion Board
+
+<!-- ditronix-image-thumbnails -->
+## Image previews
+
+Select a thumbnail or filename to view the original image.
+
+| Preview | Preview | Preview |
+| --- | --- | --- |
+| [<img src="DitroniX.net%20Power%20Energy%20Monitor%20Boards%20SDK%20Overview.jpg" alt="DitroniX.net Power Energy Monitor Boards SDK Overview" width="180" loading="lazy">](DitroniX.net%20Power%20Energy%20Monitor%20Boards%20SDK%20Overview.jpg)<br>[DitroniX.net Power Energy Monitor Boards SDK Overview.jpg](DitroniX.net%20Power%20Energy%20Monitor%20Boards%20SDK%20Overview.jpg) | [<img src="IPEX%20Expansion%20Interface%20Board%20IO%201.2306.101%20-%20Beta%203D.png" alt="IPEX Expansion Interface Board IO 1.2306.101 - Beta 3D" width="180" loading="lazy">](IPEX%20Expansion%20Interface%20Board%20IO%201.2306.101%20-%20Beta%203D.png)<br>[IPEX Expansion Interface Board IO 1.2306.101 - Beta 3D.png](IPEX%20Expansion%20Interface%20Board%20IO%201.2306.101%20-%20Beta%203D.png) | [<img src="IPEX%20Expansion%20Interface%20Board%20IO%201.2306.101%203D.png" alt="IPEX Expansion Interface Board IO 1.2306.101 3D" width="180" loading="lazy">](IPEX%20Expansion%20Interface%20Board%20IO%201.2306.101%203D.png)<br>[IPEX Expansion Interface Board IO 1.2306.101 3D.png](IPEX%20Expansion%20Interface%20Board%20IO%201.2306.101%203D.png) |
+<!-- /ditronix-image-thumbnails -->
+
+---
+
+DitroniX Ltd · [ditronix.net](https://ditronix.net)

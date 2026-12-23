@@ -10,7 +10,7 @@ Use this folder to explore the code and firmware for **IPEX Controller Expansion
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/ipex/) · [GitHub Wiki](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/wiki) · [Discussions](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/discussions)
+[Project overview](https://docs.ditronix.net/projects/ipex/) · [GitHub Wiki](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/wiki/Updates) · [Discussions](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/discussions)
 <!-- /ditronix-guide-links -->
 
 This folder currently contains documentation. There are no example source files in this folder.

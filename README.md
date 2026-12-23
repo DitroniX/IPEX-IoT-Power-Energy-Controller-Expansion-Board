@@ -6,7 +6,7 @@ This board did not go into production.  Please see the new improved [IPEM Plus](
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/ipex/) · [Code docs](https://docs.ditronix.net/code/IPEX-IoT-Power-Energy-Controller-Expansion-Board/) · [GitHub Wiki](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/wiki) · [Discussions](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/discussions)
+[Project overview](https://docs.ditronix.net/projects/ipex/) · [Code docs](https://docs.ditronix.net/code/IPEX-IoT-Power-Energy-Controller-Expansion-Board/) · [GitHub Wiki](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/wiki/Updates) · [Discussions](https://github.com/DitroniX/IPEX-IoT-Power-Energy-Controller-Expansion-Board/discussions)
 <!-- /ditronix-guide-links -->
 
 **IPEM Plus**  connectivity allows Wi-Fi connections to 2.4GHz or 5GHz, with Bluetooth, Thread and Zigbee. In addition, you may also use the inbuilt LoRa Radio IoT 850 MHz through to 930 MHz.
